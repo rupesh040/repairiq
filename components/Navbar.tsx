@@ -1,6 +1,6 @@
 "use client";
 
-import { MouseEvent, useEffect, useState } from "react";
+import { MouseEvent, useEffect, useRef, useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import contentData from "@/data/content.json";
@@ -37,20 +37,98 @@ export default function Navbar() {
       buttonHref: "#contact",
     };
 
+  const defaultHref =
+    header.links.find((l) => l.active)?.href ?? header.links[0]?.href ?? "/";
+  const [activeHref, setActiveHref] = useState<string>(defaultHref);
+  const scrollLockUntilRef = useRef<number>(0);
+  const headerRef = useRef<HTMLElement | null>(null);
+
   useEffect(() => {
     const frame = requestAnimationFrame(() => setMounted(true));
     return () => cancelAnimationFrame(frame);
   }, []);
 
   useEffect(() => {
-    const handleScroll = () => {
-      const scrolled = window.scrollY > 15;
+    const updateScrollState = () => {
+      const scrollY = window.scrollY || document.documentElement.scrollTop;
+      const scrolled = scrollY > 15;
       setIsScrolled((prev) => (prev !== scrolled ? scrolled : prev));
+
+      if (Date.now() < scrollLockUntilRef.current) {
+        return;
+      }
+
+      const trackedHrefs = header.links
+        .filter((link) => link.href.startsWith("#"))
+        .map((link) => link.href);
+
+      if (
+        header.buttonHref.startsWith("#") &&
+        !trackedHrefs.includes(header.buttonHref)
+      ) {
+        trackedHrefs.push(header.buttonHref);
+      }
+
+      const navHeight = headerRef.current?.getBoundingClientRect().height ?? 80;
+      const focalY =
+        navHeight +
+        Math.min(Math.max((window.innerHeight - navHeight) * 0.4, 140), 340);
+
+      let current = defaultHref;
+
+      if (scrollY > 30) {
+        for (const href of trackedHrefs) {
+          const el = document.getElementById(href.slice(1));
+          if (!el) continue;
+          if (el.getBoundingClientRect().top <= focalY) {
+            current = href;
+          }
+        }
+
+        if (
+          window.innerHeight + scrollY >=
+          document.documentElement.scrollHeight - 4
+        ) {
+          const lastHref = trackedHrefs[trackedHrefs.length - 1];
+          const lastEl = lastHref
+            ? document.getElementById(lastHref.slice(1))
+            : null;
+          if (
+            lastHref &&
+            lastEl &&
+            lastEl.getBoundingClientRect().top <= window.innerHeight * 0.65
+          ) {
+            current = lastHref;
+          }
+        }
+      }
+
+      setActiveHref((prev) => (prev !== current ? current : prev));
     };
-    handleScroll();
-    window.addEventListener("scroll", handleScroll, { passive: true });
-    return () => window.removeEventListener("scroll", handleScroll);
-  }, []);
+
+    const handleScrollEnd = () => {
+      scrollLockUntilRef.current = 0;
+      updateScrollState();
+    };
+
+    const frame = requestAnimationFrame(updateScrollState);
+    window.addEventListener("scroll", updateScrollState, { passive: true });
+    document.addEventListener("scroll", updateScrollState, {
+      passive: true,
+      capture: true,
+    });
+    window.addEventListener("resize", updateScrollState, { passive: true });
+    window.addEventListener("scrollend", handleScrollEnd, { passive: true });
+    return () => {
+      cancelAnimationFrame(frame);
+      window.removeEventListener("scroll", updateScrollState);
+      document.removeEventListener("scroll", updateScrollState, {
+        capture: true,
+      });
+      window.removeEventListener("resize", updateScrollState);
+      window.removeEventListener("scrollend", handleScrollEnd);
+    };
+  }, [defaultHref, header.buttonHref, header.links]);
 
   useEffect(() => {
     const handleResize = () => {
@@ -77,6 +155,8 @@ export default function Navbar() {
     setMobileMenuOpen(false);
     if (href === "/") {
       e.preventDefault();
+      scrollLockUntilRef.current = Date.now() + 800;
+      setActiveHref("/");
       window.scrollTo({ top: 0, behavior: "smooth" });
       window.history.pushState(null, "", "/");
       return;
@@ -85,6 +165,8 @@ export default function Navbar() {
       const target = document.getElementById(href.slice(1));
       if (target) {
         e.preventDefault();
+        scrollLockUntilRef.current = Date.now() + 800;
+        setActiveHref(href);
         target.scrollIntoView({ behavior: "smooth", block: "start" });
         window.history.pushState(null, "", href);
       }
@@ -93,6 +175,7 @@ export default function Navbar() {
 
   return (
     <header
+      ref={headerRef}
       className={`sticky top-0 z-50 w-full transition-[padding,background-color,box-shadow,border-color] duration-500 motion-reduce:transition-none ${
         isScrolled
           ? "bg-white/90 backdrop-blur-md shadow-[0_4px_20px_-4px_rgba(0,0,0,0.08)] py-3 border-b border-gray-100"
@@ -121,7 +204,7 @@ export default function Navbar() {
 
           <nav className="hidden md:flex items-center space-x-7 lg:space-x-10">
             {header.links.map((link, index) => {
-              const isActive = Boolean(link.active);
+              const isActive = activeHref === link.href;
               return (
                 <div
                   key={link.name}
@@ -163,7 +246,11 @@ export default function Navbar() {
             <Link
               href={header.buttonHref}
               onClick={(e) => handleSmoothScroll(e, header.buttonHref)}
-              className="group relative inline-flex items-center justify-center gap-2.5 overflow-hidden bg-[#da2838] hover:bg-[#c52231] text-white text-[15px] font-semibold px-6 py-2.5 rounded-lg shadow-sm hover:shadow-lg hover:shadow-[#da2838]/25 hover:-translate-y-0.5 active:translate-y-0 active:scale-[0.98] transition-all duration-300 ease-out"
+              className={`group relative inline-flex items-center justify-center gap-2.5 overflow-hidden bg-[#da2838] hover:bg-[#c52231] text-white text-[15px] font-semibold px-6 py-2.5 rounded-lg shadow-sm hover:shadow-lg hover:shadow-[#da2838]/25 hover:-translate-y-0.5 active:translate-y-0 active:scale-[0.98] transition-all duration-300 ease-out ${
+                activeHref === header.buttonHref
+                  ? "ring-2 ring-[#da2838]/40 ring-offset-2"
+                  : ""
+              }`}
             >
               <span
                 aria-hidden="true"
@@ -218,7 +305,7 @@ export default function Navbar() {
         <div className="overflow-hidden">
           <div className="px-4 pt-3 pb-6 space-y-1 bg-white border-t border-gray-100 shadow-lg">
             {header.links.map((link, index) => {
-              const isActive = Boolean(link.active);
+              const isActive = activeHref === link.href;
               return (
                 <div
                   key={link.name}
