@@ -1,0 +1,766 @@
+{
+  "NexOilGas": {
+    "sections": {
+      "Header": {
+        "variants": {
+          "NexOilGasHeader1": {
+            "logo": "/logo.png",
+            "logoAlt": "RepairIQ - Mobile Repair Services",
+            "links": [
+              {
+                "name": "Home",
+                "href": "/",
+                "active": true
+              },
+              {
+                "name": "About Us",
+                "href": "#about-us"
+              },
+              {
+                "name": "Services",
+                "href": "#services"
+              },
+              {
+                "name": "Why Choose Us",
+                "href": "#why-choose-us"
+              },
+              {
+                "name": "Testimonials",
+                "href": "#testimonials"
+              }
+            ],
+            "button": "Contact Us",
+            "buttonHref": "#contact"
+          }
+        }
+      },
+      "Banner": {
+        "variants": {
+          "NexOilGasBanner1": {
+            "badge": "PROFESSIONAL MOBILE REPAIR SERVICES",
+            "headingPart1": "Trusted ",
+            "headingHighlight": "Mobile Repair",
+            "headingPart2": "Solutions for Every",
+            "headingPart3": "Device",
+            "descriptionPrefix": "At ",
+            "descriptionBrand": "REPAIRIQ",
+            "descriptionSuffix": ", we deliver fast, reliable, and expert repair services to get your smartphone back to perfect performance.",
+            "fullDescription": "At REPAIRIQ, we deliver fast, reliable, and expert repair services to get your smartphone back to perfect performance.",
+            "image": "/hero.webp",
+            "imageAlt": "Trusted Mobile Repair Solutions - Smartphone Teardown with Specialized Repair Tools"
+          }
+        }
+      },
+      "About": {
+        "variants": {
+          "NexOilGasAbout1": {
+            "badge": "ABOUT REPAIRIQ",
+            "headingLine1": "Your Trusted Partner in",
+            "headingHighlight": "Mobile Repair",
+            "headingLine2": "Solutions",
+            "description": "At REPAIRIQ, we provide reliable, fast, and professional repair services for smartphones and other smart devices. Our skilled technicians, quality parts, and customer-first approach ensure your device gets the best care and performance.",
+            "missionBadge": "Our Mission:",
+            "missionQuote": "“Restore Devices, Keep You Connected”",
+            "image1": "/about-2.webp",
+            "image1Alt": "Precision motherboard and chip micro-soldering repair",
+            "image2": "/about-1.webp",
+            "image2Alt": "Expert certified technician repairing mobile smartphone",
+            "image3": "/about-3.webp",
+            "image3Alt": "Technician carefully installing replacement OLED screen assembly"
+          }
+        }
+      },
+      "Services": {
+        "variants": {
+          "NexOilGasServices1": {
+            "badge": "OUR SERVICES",
+            "headingPart1": "Comprehensive ",
+            "headingHighlight": "Mobile Repair",
+            "headingPart2": " Services",
+            "subtitle": "From screen replacement to performance upgrades, we offer complete solutions for all your mobile device needs.",
+            "defaultOpenId": "screen-display-repair",
+            "items": [
+              {
+                "id": "screen-display-repair",
+                "number": "/01/",
+                "title": "Screen & Display Repair",
+                "description": "Get your cracked or damaged screen fixed with precision and genuine parts. We repair and replace screens for all major brands, ensuring a clear, responsive, and like-new display experience.",
+                "features": [
+                  "Genuine parts only",
+                  "All major brands covered",
+                  "Warranty on repair"
+                ],
+                "image": "/service.webp",
+                "imageAlt": "Technician removing cracked smartphone display with precision suction tool"
+              },
+              {
+                "id": "battery-replacement-services",
+                "number": "/02/",
+                "title": "Battery Replacement Services",
+                "description": "Restore all-day battery life and reliable power performance with certified replacement cells. Our technicians safely install new batteries and run complete charging diagnostics.",
+                "features": [
+                  "High-capacity cells",
+                  "Same-day replacement",
+                  "Charging health tested"
+                ],
+                "image": "/about-3.webp",
+                "imageAlt": "Technician inspecting internal smartphone battery and display assembly"
+              },
+              {
+                "id": "data-recovery-services",
+                "number": "/03/",
+                "title": "Data Recovery Services",
+                "description": "Recover essential photos, contacts, and files from liquid-damaged, dead, or unresponsive devices using precision chip-level diagnostics and secure extraction methods.",
+                "features": [
+                  "Strict privacy protection",
+                  "Liquid damage recovery",
+                  "Board-level extraction"
+                ],
+                "image": "/about-2.webp",
+                "imageAlt": "Micro-soldering circuit board data recovery repair"
+              },
+              {
+                "id": "hardware-upgrade-tuning",
+                "number": "/04/",
+                "title": "Hardware Upgrade & Tuning",
+                "description": "Keep your mobile hardware running at peak performance with charging port replacements, camera module repairs, speaker restoration, and full thermal tuning.",
+                "features": [
+                  "OEM-grade components",
+                  "Full hardware diagnostics",
+                  "Performance optimization"
+                ],
+                "image": "/about-1.webp",
+                "imageAlt": "Certified technician performing mobile hardware tuning and diagnostics"
+              }
+            ]
+          }
+        }
+      },
+      "WhyChooseUs": {
+        "variants": {
+          "NexOilGasWhyChooseUs1": {
+            "badge": "WHY CHOOSE US",
+            "headingLine1": "The Right Choice for",
+            "headingHighlight": "Mobile Repair",
+            "headingLine2Suffix": " Services",
+            "description": "With skilled technicians, genuine parts, and a customer-first approach, we deliver reliable and high-quality repair solutions that keep your devices running like new.",
+            "items": [
+              {
+                "id": "professional-technicians",
+                "title": "Professional Technicians",
+                "icon": "technician",
+                "image": "/why-1.webp",
+                "imageAlt": "Certified RepairIQ technician wearing safety glasses repairing a smartphone"
+              },
+              {
+                "id": "same-day-repairs",
+                "title": "Same Day Repairs",
+                "icon": "stopwatch",
+                "image": "/why-2.webp",
+                "imageAlt": "Precision screwdriver repairing internal smartphone motherboard components"
+              },
+              {
+                "id": "genuine-parts",
+                "title": "Genuine Parts",
+                "icon": "shield",
+                "image": "/why-3.webp",
+                "imageAlt": "Technician placing genuine replacement microchip component onto mobile board"
+              }
+            ]
+          }
+        }
+      },
+      "Testimonials": {
+        "variants": {
+          "NexOilGasTestimonials1": {
+            "badge": "TESTIMONIALS",
+            "headingPart1": "What Our ",
+            "headingHighlight": "Customers",
+            "headingPart2": " Say",
+            "subtitle": "Real experiences from our valued customers who trust RepairIQ for reliable and professional mobile repair services.",
+            "items": [
+              {
+                "id": "rohit-sharma",
+                "name": "Rohit Sharma",
+                "role": "Software Engineer",
+                "quote": "Excellent service! My phone screen was fixed the same day, and it looks brand new. The team was professional and very helpful.",
+                "rating": 5,
+                "image": "/testimonial-1.webp",
+                "imageAlt": "Rohit Sharma, Software Engineer"
+              },
+              {
+                "id": "sneha-verma",
+                "name": "Sneha Verma",
+                "role": "Marketing Executive",
+                "quote": "Quick, affordable, and reliable. They replaced my phone battery in no time, and the performance is now much better.",
+                "rating": 5,
+                "image": "/testimonial-2.webp",
+                "imageAlt": "Sneha Verma, Marketing Executive"
+              },
+              {
+                "id": "aman-khurana",
+                "name": "Aman Khurana",
+                "role": "Business Owner",
+                "quote": "Highly satisfied with the repair service. Genuine parts, transparent pricing, and great customer support. Highly recommend RepairIQ!",
+                "rating": 5,
+                "image": "/testimonial-3.webp",
+                "imageAlt": "Aman Khurana, Business Owner"
+              }
+            ]
+          }
+        }
+      },
+      "Contact": {
+        "variants": {
+          "NexOilGasContact1": {
+            "badge": "CONTACT US",
+            "headingLine1": "Need Help with Your",
+            "headingLine2Prefix": "Device? ",
+            "headingHighlight": "Contact Us",
+            "description": "Book your preferred repair slot with RepairIQ and get fast, hassle-free service from our expert technicians. Choose a convenient time, and we’ll ensure your device receives quick and professional attention.",
+            "infoCards": [
+              {
+                "id": "call-us",
+                "icon": "phone",
+                "title": "Call Us",
+                "items": [
+                  {
+                    "label": "+1000-000-000",
+                    "href": "tel:+1000000000"
+                  }
+                ]
+              },
+              {
+                "id": "email-us",
+                "icon": "email",
+                "title": "Email Us",
+                "items": [
+                  {
+                    "label": "info@xyz.com",
+                    "href": "mailto:info@xyz.com"
+                  }
+                ]
+              },
+              {
+                "id": "visit-us",
+                "icon": "address",
+                "title": "Address",
+                "items": [
+                  {
+                    "label": "742 Oakwood Ave, Austin, TX 78701",
+                    "href": "https://maps.google.com/?q=742+Oakwood+Ave,+Austin,+TX+78701"
+                  }
+                ]
+              }
+            ],
+            "form": {
+              "headerTitle": "Send Us a Message",
+              "nameLabel": "Your Name",
+              "phoneLabel": "Phone No",
+              "emailLabel": "Email",
+              "dateLabel": "Preferred Date",
+              "deviceTypeLabel": "Device Type",
+              "deviceTypes": [
+                "iPhone",
+                "Samsung Galaxy",
+                "Google Pixel",
+                "OnePlus",
+                "iPad / Tablet",
+                "Other Smart Device"
+              ],
+              "serviceTypeLabel": "Service Type",
+              "serviceTypes": [
+                "Screen & Display Repair",
+                "Battery Replacement Services",
+                "Data Recovery Services",
+                "Hardware Upgrade & Tuning",
+                "General Diagnostics"
+              ],
+              "messageLabel": "Message",
+              "messagePlaceholder": "To better assist you, please describe how we can help...",
+              "submitAriaLabel": "Send message",
+              "successMessage": "Thank you! Your repair inquiry has been received. Our team will reach out shortly."
+            }
+          }
+        }
+      },
+      "Footer": {
+        "variants": {
+          "NexOilGasFooter1": {
+            "logo": "/logo-light.png",
+            "logoAlt": "RepairIQ - Mobile Repair Services",
+            "description": "Professional mobile repair services with genuine parts, expert technicians, and fast turnaround.",
+            "quickLinksTitle": "Quick Links",
+            "quickLinks": [
+              {
+                "name": "Home",
+                "href": "/"
+              },
+              {
+                "name": "About Us",
+                "href": "#about-us"
+              },
+              {
+                "name": "Services",
+                "href": "#services"
+              },
+              {
+                "name": "Why Choose Us",
+                "href": "#why-choose-us"
+              }
+            ],
+            "supportTitle": "Support",
+            "supportLinks": [
+              {
+                "name": "Testimonials",
+                "href": "#testimonials"
+              },
+              {
+                "name": "Contact Us",
+                "href": "#contact"
+              }
+            ],
+            "contactTitle": "Get in Touch",
+            "contactRows": [
+              {
+                "id": "footer-phone",
+                "icon": "phone",
+                "items": [
+                  {
+                    "label": "+1000-000-000",
+                    "href": "tel:+1000000000"
+                  }
+                ]
+              },
+              {
+                "id": "footer-email",
+                "icon": "email",
+                "items": [
+                  {
+                    "label": "info@xyz.com",
+                    "href": "mailto:info@xyz.com"
+                  }
+                ]
+              },
+              {
+                "id": "footer-address",
+                "icon": "address",
+                "items": [
+                  {
+                    "label": "742 Oakwood Ave, Austin, TX 78701",
+                    "href": "https://maps.google.com/?q=742+Oakwood+Ave,+Austin,+TX+78701"
+                  }
+                ]
+              }
+            ],
+            "copyright": "© 2026 RepairIQ. All Rights Reserved. Powered by Lestow",
+            "social": [
+              {
+                "name": "Facebook",
+                "icon": "facebook",
+                "href": "https://www.facebook.com/"
+              },
+              {
+                "name": "Instagram",
+                "icon": "instagram",
+                "href": "https://www.instagram.com/"
+              },
+              {
+                "name": "LinkedIn",
+                "icon": "linkedin",
+                "href": "https://www.linkedin.com/"
+              },
+              {
+                "name": "YouTube",
+                "icon": "youtube",
+                "href": "https://www.youtube.com/"
+              }
+            ]
+          }
+        }
+      }
+    }
+  },
+  "RepairIQ": {
+    "sections": {
+      "Header": {
+        "variants": {
+          "RepairIQHeader1": {
+            "logo": "/logo.png",
+            "logoAlt": "RepairIQ - Mobile Repair Services",
+            "links": [
+              {
+                "name": "Home",
+                "href": "/",
+                "active": true
+              },
+              {
+                "name": "About Us",
+                "href": "#about-us"
+              },
+              {
+                "name": "Services",
+                "href": "#services"
+              },
+              {
+                "name": "Why Choose Us",
+                "href": "#why-choose-us"
+              },
+              {
+                "name": "Testimonials",
+                "href": "#testimonials"
+              }
+            ],
+            "button": "Contact Us",
+            "buttonHref": "#contact"
+          }
+        }
+      },
+      "Banner": {
+        "variants": {
+          "RepairIQBanner1": {
+            "badge": "PROFESSIONAL MOBILE REPAIR SERVICES",
+            "headingPart1": "Trusted ",
+            "headingHighlight": "Mobile Repair",
+            "headingPart2": "Solutions for Every",
+            "headingPart3": "Device",
+            "descriptionPrefix": "At ",
+            "descriptionBrand": "REPAIRIQ",
+            "descriptionSuffix": ", we deliver fast, reliable, and expert repair services to get your smartphone back to perfect performance.",
+            "fullDescription": "At REPAIRIQ, we deliver fast, reliable, and expert repair services to get your smartphone back to perfect performance.",
+            "image": "/hero.webp",
+            "imageAlt": "Trusted Mobile Repair Solutions - Smartphone Teardown with Specialized Repair Tools"
+          }
+        }
+      },
+      "About": {
+        "variants": {
+          "RepairIQAbout1": {
+            "badge": "ABOUT REPAIRIQ",
+            "headingLine1": "Your Trusted Partner in",
+            "headingHighlight": "Mobile Repair",
+            "headingLine2": "Solutions",
+            "description": "At REPAIRIQ, we provide reliable, fast, and professional repair services for smartphones and other smart devices. Our skilled technicians, quality parts, and customer-first approach ensure your device gets the best care and performance.",
+            "missionBadge": "Our Mission:",
+            "missionQuote": "“Restore Devices, Keep You Connected”",
+            "image1": "/about-2.webp",
+            "image1Alt": "Precision motherboard and chip micro-soldering repair",
+            "image2": "/about-1.webp",
+            "image2Alt": "Expert certified technician repairing mobile smartphone",
+            "image3": "/about-3.webp",
+            "image3Alt": "Technician carefully installing replacement OLED screen assembly"
+          }
+        }
+      },
+      "Services": {
+        "variants": {
+          "RepairIQServices1": {
+            "badge": "OUR SERVICES",
+            "headingPart1": "Comprehensive ",
+            "headingHighlight": "Mobile Repair",
+            "headingPart2": " Services",
+            "subtitle": "From screen replacement to performance upgrades, we offer complete solutions for all your mobile device needs.",
+            "defaultOpenId": "screen-display-repair",
+            "items": [
+              {
+                "id": "screen-display-repair",
+                "number": "/01/",
+                "title": "Screen & Display Repair",
+                "description": "Get your cracked or damaged screen fixed with precision and genuine parts. We repair and replace screens for all major brands, ensuring a clear, responsive, and like-new display experience.",
+                "features": [
+                  "Genuine parts only",
+                  "All major brands covered",
+                  "Warranty on repair"
+                ],
+                "image": "/service.webp",
+                "imageAlt": "Technician removing cracked smartphone display with precision suction tool"
+              },
+              {
+                "id": "battery-replacement-services",
+                "number": "/02/",
+                "title": "Battery Replacement Services",
+                "description": "Restore all-day battery life and reliable power performance with certified replacement cells. Our technicians safely install new batteries and run complete charging diagnostics.",
+                "features": [
+                  "High-capacity cells",
+                  "Same-day replacement",
+                  "Charging health tested"
+                ],
+                "image": "/about-3.webp",
+                "imageAlt": "Technician inspecting internal smartphone battery and display assembly"
+              },
+              {
+                "id": "data-recovery-services",
+                "number": "/03/",
+                "title": "Data Recovery Services",
+                "description": "Recover essential photos, contacts, and files from liquid-damaged, dead, or unresponsive devices using precision chip-level diagnostics and secure extraction methods.",
+                "features": [
+                  "Strict privacy protection",
+                  "Liquid damage recovery",
+                  "Board-level extraction"
+                ],
+                "image": "/about-2.webp",
+                "imageAlt": "Micro-soldering circuit board data recovery repair"
+              },
+              {
+                "id": "hardware-upgrade-tuning",
+                "number": "/04/",
+                "title": "Hardware Upgrade & Tuning",
+                "description": "Keep your mobile hardware running at peak performance with charging port replacements, camera module repairs, speaker restoration, and full thermal tuning.",
+                "features": [
+                  "OEM-grade components",
+                  "Full hardware diagnostics",
+                  "Performance optimization"
+                ],
+                "image": "/about-1.webp",
+                "imageAlt": "Certified technician performing mobile hardware tuning and diagnostics"
+              }
+            ]
+          }
+        }
+      },
+      "WhyChooseUs": {
+        "variants": {
+          "RepairIQWhyChooseUs1": {
+            "badge": "WHY CHOOSE US",
+            "headingLine1": "The Right Choice for",
+            "headingHighlight": "Mobile Repair",
+            "headingLine2Suffix": " Services",
+            "description": "With skilled technicians, genuine parts, and a customer-first approach, we deliver reliable and high-quality repair solutions that keep your devices running like new.",
+            "items": [
+              {
+                "id": "professional-technicians",
+                "title": "Professional Technicians",
+                "icon": "technician",
+                "image": "/why-1.webp",
+                "imageAlt": "Certified RepairIQ technician wearing safety glasses repairing a smartphone"
+              },
+              {
+                "id": "same-day-repairs",
+                "title": "Same Day Repairs",
+                "icon": "stopwatch",
+                "image": "/why-2.webp",
+                "imageAlt": "Precision screwdriver repairing internal smartphone motherboard components"
+              },
+              {
+                "id": "genuine-parts",
+                "title": "Genuine Parts",
+                "icon": "shield",
+                "image": "/why-3.webp",
+                "imageAlt": "Technician placing genuine replacement microchip component onto mobile board"
+              }
+            ]
+          }
+        }
+      },
+      "Testimonials": {
+        "variants": {
+          "RepairIQTestimonials1": {
+            "badge": "TESTIMONIALS",
+            "headingPart1": "What Our ",
+            "headingHighlight": "Customers",
+            "headingPart2": " Say",
+            "subtitle": "Real experiences from our valued customers who trust RepairIQ for reliable and professional mobile repair services.",
+            "items": [
+              {
+                "id": "rohit-sharma",
+                "name": "Rohit Sharma",
+                "role": "Software Engineer",
+                "quote": "Excellent service! My phone screen was fixed the same day, and it looks brand new. The team was professional and very helpful.",
+                "rating": 5,
+                "image": "/testimonial-1.webp",
+                "imageAlt": "Rohit Sharma, Software Engineer"
+              },
+              {
+                "id": "sneha-verma",
+                "name": "Sneha Verma",
+                "role": "Marketing Executive",
+                "quote": "Quick, affordable, and reliable. They replaced my phone battery in no time, and the performance is now much better.",
+                "rating": 5,
+                "image": "/testimonial-2.webp",
+                "imageAlt": "Sneha Verma, Marketing Executive"
+              },
+              {
+                "id": "aman-khurana",
+                "name": "Aman Khurana",
+                "role": "Business Owner",
+                "quote": "Highly satisfied with the repair service. Genuine parts, transparent pricing, and great customer support. Highly recommend RepairIQ!",
+                "rating": 5,
+                "image": "/testimonial-3.webp",
+                "imageAlt": "Aman Khurana, Business Owner"
+              }
+            ]
+          }
+        }
+      },
+      "Contact": {
+        "variants": {
+          "RepairIQContact1": {
+            "badge": "CONTACT US",
+            "headingLine1": "Need Help with Your",
+            "headingLine2Prefix": "Device? ",
+            "headingHighlight": "Contact Us",
+            "description": "Book your preferred repair slot with RepairIQ and get fast, hassle-free service from our expert technicians. Choose a convenient time, and we’ll ensure your device receives quick and professional attention.",
+            "infoCards": [
+              {
+                "id": "call-us",
+                "icon": "phone",
+                "title": "Call Us",
+                "items": [
+                  {
+                    "label": "+1000-000-000",
+                    "href": "tel:+1000000000"
+                  }
+                ]
+              },
+              {
+                "id": "email-us",
+                "icon": "email",
+                "title": "Email Us",
+                "items": [
+                  {
+                    "label": "info@xyz.com",
+                    "href": "mailto:info@xyz.com"
+                  }
+                ]
+              },
+              {
+                "id": "visit-us",
+                "icon": "address",
+                "title": "Address",
+                "items": [
+                  {
+                    "label": "742 Oakwood Ave, Austin, TX 78701",
+                    "href": "https://maps.google.com/?q=742+Oakwood+Ave,+Austin,+TX+78701"
+                  }
+                ]
+              }
+            ],
+            "form": {
+              "headerTitle": "Send Us a Message",
+              "nameLabel": "Your Name",
+              "phoneLabel": "Phone No",
+              "emailLabel": "Email",
+              "dateLabel": "Preferred Date",
+              "deviceTypeLabel": "Device Type",
+              "deviceTypes": [
+                "iPhone",
+                "Samsung Galaxy",
+                "Google Pixel",
+                "OnePlus",
+                "iPad / Tablet",
+                "Other Smart Device"
+              ],
+              "serviceTypeLabel": "Service Type",
+              "serviceTypes": [
+                "Screen & Display Repair",
+                "Battery Replacement Services",
+                "Data Recovery Services",
+                "Hardware Upgrade & Tuning",
+                "General Diagnostics"
+              ],
+              "messageLabel": "Message",
+              "messagePlaceholder": "To better assist you, please describe how we can help...",
+              "submitAriaLabel": "Send message",
+              "successMessage": "Thank you! Your repair inquiry has been received. Our team will reach out shortly."
+            }
+          }
+        }
+      },
+      "Footer": {
+        "variants": {
+          "RepairIQFooter1": {
+            "logo": "/logo-light.png",
+            "logoAlt": "RepairIQ - Mobile Repair Services",
+            "description": "Professional mobile repair services with genuine parts, expert technicians, and fast turnaround.",
+            "quickLinksTitle": "Quick Links",
+            "quickLinks": [
+              {
+                "name": "Home",
+                "href": "/"
+              },
+              {
+                "name": "About Us",
+                "href": "#about-us"
+              },
+              {
+                "name": "Services",
+                "href": "#services"
+              },
+              {
+                "name": "Why Choose Us",
+                "href": "#why-choose-us"
+              }
+            ],
+            "supportTitle": "Support",
+            "supportLinks": [
+              {
+                "name": "Testimonials",
+                "href": "#testimonials"
+              },
+              {
+                "name": "Contact Us",
+                "href": "#contact"
+              }
+            ],
+            "contactTitle": "Get in Touch",
+            "contactRows": [
+              {
+                "id": "footer-phone",
+                "icon": "phone",
+                "items": [
+                  {
+                    "label": "+1000-000-000",
+                    "href": "tel:+1000000000"
+                  }
+                ]
+              },
+              {
+                "id": "footer-email",
+                "icon": "email",
+                "items": [
+                  {
+                    "label": "info@xyz.com",
+                    "href": "mailto:info@xyz.com"
+                  }
+                ]
+              },
+              {
+                "id": "footer-address",
+                "icon": "address",
+                "items": [
+                  {
+                    "label": "742 Oakwood Ave, Austin, TX 78701",
+                    "href": "https://maps.google.com/?q=742+Oakwood+Ave,+Austin,+TX+78701"
+                  }
+                ]
+              }
+            ],
+            "copyright": "© 2026 RepairIQ. All Rights Reserved. Powered by Lestow",
+            "social": [
+              {
+                "name": "Facebook",
+                "icon": "facebook",
+                "href": "https://www.facebook.com/"
+              },
+              {
+                "name": "Instagram",
+                "icon": "instagram",
+                "href": "https://www.instagram.com/"
+              },
+              {
+                "name": "LinkedIn",
+                "icon": "linkedin",
+                "href": "https://www.linkedin.com/"
+              },
+              {
+                "name": "YouTube",
+                "icon": "youtube",
+                "href": "https://www.youtube.com/"
+              }
+            ]
+          }
+        }
+      }
+    }
+  }
+}
